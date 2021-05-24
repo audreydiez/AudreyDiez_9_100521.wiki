@@ -7,8 +7,8 @@
 * End2End Tests
 
 **Helpers**
-* setup-jest
-* DOM Elements
-* Modal Mocking
-* Event Listener
-* User Event
+* [setup-js](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/setup-jest)
+* [DOM Elements](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/DOM-Elements)
+* [Modal mock](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/Modal-Mocking)
+* [Event Listener](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/Event-Listener)
+* [User event](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/User-Event)
