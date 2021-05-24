@@ -1,3 +1,4 @@
 Helpers
-> setup-jest
+* setup-jest
+
 > Modal Mocking
