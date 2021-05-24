@@ -1,1 +1,1 @@
-[Home](https://github.com/audreydiez/AudreyDiez_9_100521/wiki) | Architecture | Tests | Helpers
+[Home](https://github.com/audreydiez/AudreyDiez_9_100521/wiki) | [Architecture](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/How-it-works) | [Tests](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/TU-coverage) | [Helpers](https://github.com/audreydiez/AudreyDiez_9_100521/wiki/setup-jest)
